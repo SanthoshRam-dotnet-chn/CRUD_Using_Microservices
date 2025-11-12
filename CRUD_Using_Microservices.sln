@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microservice_Product", "Mic
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microservices_Orders", "Microservices_Orders\Microservices_Orders.csproj", "{4199ABA1-82BA-4D2D-9AB2-1168EABDB826}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gateway_API", "Gateway_API\Gateway_API.csproj", "{BE232121-433F-49CB-8070-39E75AF9932B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{4199ABA1-82BA-4D2D-9AB2-1168EABDB826}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4199ABA1-82BA-4D2D-9AB2-1168EABDB826}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4199ABA1-82BA-4D2D-9AB2-1168EABDB826}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE232121-433F-49CB-8070-39E75AF9932B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE232121-433F-49CB-8070-39E75AF9932B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE232121-433F-49CB-8070-39E75AF9932B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE232121-433F-49CB-8070-39E75AF9932B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

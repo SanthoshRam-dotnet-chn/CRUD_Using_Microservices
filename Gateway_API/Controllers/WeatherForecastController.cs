@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace Microservices_Orders.Controllers
+namespace Gateway_API.Controllers
 {
     [ApiController]
     [Route("[controller]")]
